@@ -1,0 +1,1 @@
+["The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)", {"best_bound": null, "constraint_count": 35, "has_incumbent": false, "mip_gap": null, "raw_status": 2, "solver": "SciPy linprog (HiGHS)", "solver_version": "1.18.1", "variable_count": 42}]

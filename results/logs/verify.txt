@@ -1,0 +1,3 @@
+results/debug 16 records verified; file digests, evaluations and metrics match
+results/diagnostic 36 records verified; file digests, evaluations and metrics match
+results/final 388 records verified; file digests, evaluations and metrics match

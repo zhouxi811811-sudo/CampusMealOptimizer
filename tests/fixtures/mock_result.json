@@ -1,0 +1,9 @@
+{
+  "method":"fake","status":"error","objective":999,"runtime_s":0,"seed":0,
+  "message":"Test fixture only","metadata":{"has_incumbent":false},
+  "plan":[
+    {"food_id":"T03","meal":"breakfast","portions":1},
+    {"food_id":"T01","meal":"lunch","portions":1},
+    {"food_id":"T02","meal":"dinner","portions":1}
+  ]
+}

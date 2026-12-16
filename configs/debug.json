@@ -1,0 +1,6 @@
+{
+  "split":"debug","data":"tests/fixtures/tiny_foods.csv",
+  "limits":"tests/fixtures/tiny_limits.json","seeds":[],
+  "sweep_instances":0,"failures":["low_budget","conflict"],
+  "base_commit":"4c4d79ff00ee939eb4b23e172aab6c41aeeedc7c"
+}

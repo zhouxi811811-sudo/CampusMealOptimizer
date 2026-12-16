@@ -1,0 +1,104 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /workspace/scratch/35c5d7b4f05c/CampusMealOptimizer-feature-b-solvers/../env/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/scratch/35c5d7b4f05c/CampusMealOptimizer-feature-b-solvers
+collecting ... collected 76 items
+
+tests/test_baseline.py::test_greedy_matches_hand_calculated_three_food_plan PASSED [  1%]
+tests/test_baseline.py::test_greedy_is_deterministic_across_seeds PASSED [  2%]
+tests/test_baseline.py::test_greedy_plan_is_sparse_canonical_and_integer PASSED [  3%]
+tests/test_baseline.py::test_greedy_respects_real_caps_budget_and_meal_tags PASSED [  5%]
+tests/test_baseline.py::test_greedy_budget_failure_is_error_not_infeasible PASSED [  6%]
+tests/test_baseline.py::test_greedy_reports_max_steps_without_claiming_infeasibility PASSED [  7%]
+tests/test_baseline.py::test_score_candidate_prefers_empty_meal_and_rejects_infeasible_additions PASSED [  9%]
+tests/test_baseline.py::test_repair_plan_fixes_energy_share_and_returns_none_if_no_gain PASSED [ 10%]
+tests/test_data.py::test_build_problem_sorts_and_returns_problem PASSED  [ 11%]
+tests/test_data.py::test_load_foods_keeps_every_valid_row PASSED         [ 13%]
+tests/test_data.py::test_missing_column_is_reported PASSED               [ 14%]
+tests/test_data.py::test_negative_price_reports_row_and_field PASSED     [ 15%]
+tests/test_data.py::test_duplicate_food_id_is_rejected PASSED            [ 17%]
+tests/test_data.py::test_unknown_meal_tag_is_rejected PASSED             [ 18%]
+tests/test_data.py::test_non_finite_nutrition_is_rejected PASSED         [ 19%]
+tests/test_data.py::test_empty_cell_is_rejected PASSED                   [ 21%]
+tests/test_data.py::test_completely_empty_row_is_rejected_not_dropped PASSED [ 22%]
+tests/test_data.py::test_source_meta_requires_kind_ref_and_basis PASSED  [ 23%]
+tests/test_data.py::test_source_meta_kind_must_be_known PASSED           [ 25%]
+tests/test_data.py::test_max_per_meal_must_be_integer PASSED             [ 26%]
+tests/test_data.py::test_max_per_meal_cannot_exceed_max_per_day PASSED   [ 27%]
+tests/test_data.py::test_preference_outside_unit_interval_is_rejected PASSED [ 28%]
+tests/test_data.py::test_validate_data_does_not_mutate_inputs PASSED     [ 30%]
+tests/test_data.py::test_config_requires_all_contract_keys PASSED        [ 31%]
+tests/test_data.py::test_config_lower_must_not_exceed_upper PASSED       [ 32%]
+tests/test_data.py::test_config_meal_share_must_lie_in_unit_interval PASSED [ 34%]
+tests/test_data.py::test_config_meal_portions_must_be_integers PASSED    [ 35%]
+tests/test_data.py::test_config_impossible_share_bounds_are_rejected PASSED [ 36%]
+tests/test_data.py::test_load_config_requires_schema_version PASSED      [ 38%]
+tests/test_data.py::test_load_config_reports_json_line PASSED            [ 39%]
+tests/test_data.py::test_per_portion_units_are_consistent PASSED         [ 40%]
+tests/test_evaluate.py::test_hand_calculation_despite_wrong_status PASSED [ 42%]
+tests/test_evaluate.py::test_missing[optimal] PASSED                     [ 43%]
+tests/test_evaluate.py::test_missing[time_limit] PASSED                  [ 44%]
+tests/test_evaluate.py::test_missing[infeasible] PASSED                  [ 46%]
+tests/test_evaluate.py::test_missing[error] PASSED                       [ 47%]
+tests/test_evaluate.py::test_invalid[nan] PASSED                         [ 48%]
+tests/test_evaluate.py::test_invalid[inf] PASSED                         [ 50%]
+tests/test_evaluate.py::test_invalid[-1] PASSED                          [ 51%]
+tests/test_evaluate.py::test_invalid[True] PASSED                        [ 52%]
+tests/test_evaluate.py::test_invalid[2] PASSED                           [ 53%]
+tests/test_evaluate.py::test_invalid[None] PASSED                        [ 55%]
+tests/test_evaluate.py::test_bad_row[change0] PASSED                     [ 56%]
+tests/test_evaluate.py::test_bad_row[change1] PASSED                     [ 57%]
+tests/test_evaluate.py::test_bad_row[change2] PASSED                     [ 59%]
+tests/test_evaluate.py::test_bad_row[change3] PASSED                     [ 60%]
+tests/test_evaluate.py::test_false_success PASSED                        [ 61%]
+tests/test_evaluate.py::test_bounds PASSED                               [ 63%]
+tests/test_evaluate.py::test_availability PASSED                         [ 64%]
+tests/test_evaluate.py::test_daily_distinct PASSED                       [ 65%]
+tests/test_evaluate.py::test_tolerance_and_diversity PASSED              [ 67%]
+tests/test_evaluate.py::test_scenario_isolation PASSED                   [ 68%]
+tests/test_evaluate.py::test_abc[greedy] PASSED                          [ 69%]
+tests/test_evaluate.py::test_abc[lp] PASSED                              [ 71%]
+tests/test_evaluate.py::test_abc[ilp] PASSED                             [ 72%]
+tests/test_evaluate.py::test_abc[improved_ilp] PASSED                    [ 73%]
+tests/test_evaluate.py::test_infeasible_budget PASSED                    [ 75%]
+tests/test_evaluate.py::test_small_negative PASSED                       [ 76%]
+tests/test_evaluate.py::test_fractional PASSED                           [ 77%]
+tests/test_evaluate.py::test_mock_persistence[optimal-True] PASSED       [ 78%]
+tests/test_evaluate.py::test_mock_persistence[time_limit-True] PASSED    [ 80%]
+tests/test_evaluate.py::test_mock_persistence[time_limit-False] PASSED   [ 81%]
+tests/test_evaluate.py::test_mock_persistence[infeasible-False] PASSED   [ 82%]
+tests/test_evaluate.py::test_exception PASSED                            [ 84%]
+tests/test_evaluate.py::test_debug_rebuild PASSED                        [ 85%]
+tests/test_evaluate.py::test_size_and_pairing PASSED                     [ 86%]
+tests/test_integration_ab.py::test_four_solvers_share_the_same_problem_and_result_contract PASSED [ 88%]
+tests/test_solvers.py::test_lp_matrix_and_unavailable_meal_bound PASSED  [ 89%]
+tests/test_solvers.py::test_lp_is_lower_bound_of_exhaustive_ilp PASSED   [ 90%]
+tests/test_solvers.py::test_ilp_matches_exhaustive_integer_truth PASSED  [ 92%]
+tests/test_solvers.py::test_four_ablation_modes[False-False] PASSED      [ 93%]
+tests/test_solvers.py::test_four_ablation_modes[True-False] PASSED       [ 94%]
+tests/test_solvers.py::test_four_ablation_modes[False-True] PASSED       [ 96%]
+tests/test_solvers.py::test_four_ablation_modes[True-True] PASSED        [ 97%]
+tests/test_solvers.py::test_y_bidirectional_link PASSED                  [ 98%]
+tests/test_solvers.py::test_too_high_diversity_is_infeasible PASSED      [100%]
+
+=============================== warnings summary ===============================
+tests/test_evaluate.py: 312 warnings
+tests/test_integration_ab.py: 210 warnings
+tests/test_solvers.py: 108 warnings
+  /workspace/scratch/35c5d7b4f05c/env/lib/python3.12/site-packages/pulp/pulp.py:318: DeprecationWarning: Constructing LpVariable(name, ...) directly is deprecated; in PuLP 4.0 use prob.add_variable(name, lowBound, upBound, cat=...). Variables are then attached to the model when created.
+    _v4_deprecation(msg, stacklevel=2)
+
+tests/test_evaluate.py: 11 warnings
+tests/test_integration_ab.py: 2 warnings
+tests/test_solvers.py: 6 warnings
+  /workspace/scratch/35c5d7b4f05c/env/lib/python3.12/site-packages/pulp/pulp.py:1642: DeprecationWarning: Using LpProblem.constraints as a dict mapping is deprecated; in PuLP 4.0 constraints are returned by prob.constraints() as a list. Use get_constraint_by_name(name) or iterate prob.constraints() and compare constraint names.
+    self._warn_mapping()
+
+tests/test_evaluate.py: 11 warnings
+tests/test_integration_ab.py: 2 warnings
+tests/test_solvers.py: 7 warnings
+  /workspace/scratch/35c5d7b4f05c/env/lib/python3.12/site-packages/pulp/apis/coin_api.py:70: DeprecationWarning: PULP_CBC_CMD is deprecated and will be removed in PuLP 4.0. Install CBC with `pip install pulp[cbc]` and use COIN_CMD instead.
+    v4_deprecation(PULP_CBC_CMD_DEPRECATION_MSG, stacklevel=stacklevel)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 76 passed, 669 warnings in 4.72s =======================

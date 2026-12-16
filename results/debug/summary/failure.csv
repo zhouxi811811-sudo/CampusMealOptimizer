@@ -1,0 +1,9 @@
+﻿group,value,method,n,feasible_n,failure_rate,rejected_n,base_feasible_rate,full_feasible_rate,integer_feasible_rate,executable_full_rate,active_feasible_rate,runtime_s,runtime_s_sd,cost_yuan,cost_yuan_sd,distinct_foods,distinct_foods_sd,preference_penalty,preference_penalty_sd,energy_kcal,energy_kcal_sd,protein_g,protein_g_sd,fat_g,fat_g_sd,carb_g,carb_g_sd,carb_g_above_min,carb_g_above_min_sd,carb_g_below_max,carb_g_below_max_sd,energy_kcal_above_min,energy_kcal_above_min_sd,energy_kcal_below_max,energy_kcal_below_max_sd,fat_g_above_min,fat_g_above_min_sd,fat_g_below_max,fat_g_below_max_sd,protein_g_above_min,protein_g_above_min_sd,protein_g_below_max,protein_g_below_max_sd
+failure,low_budget,greedy,1,0,1.0,0,0.0,0.0,1.0,0.0,0.0,0.002473454999972091,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+failure,low_budget,lp,1,0,1.0,0,0.0,0.0,0.0,0.0,0.0,0.005965004000017871,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+failure,low_budget,ilp,1,0,1.0,0,0.0,0.0,0.0,0.0,0.0,0.01162797100005264,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+failure,low_budget,improved_ilp,1,0,1.0,0,0.0,0.0,0.0,0.0,0.0,0.015209803000061584,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+failure,conflict,greedy,1,0,1.0,1,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+failure,conflict,lp,1,0,1.0,1,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+failure,conflict,ilp,1,0,1.0,1,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+failure,conflict,improved_ilp,1,0,1.0,1,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

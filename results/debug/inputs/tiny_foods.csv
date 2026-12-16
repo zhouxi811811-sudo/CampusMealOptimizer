@@ -1,0 +1,4 @@
+food_id,name,category,meal_tags,portion_g,price_yuan,energy_kcal,protein_g,fat_g,carb_g,preference,max_per_meal,max_per_day,source_meta
+T01,测试米饭,staple,lunch|dinner,150,1.0,200,5.0,1.0,40.0,0.8,1,2,"{""kind"":""simulated"",""ref"":""pytest fixture"",""basis"":""hand-calculated test values""}"
+T02,测试鸡胸肉,protein,lunch|dinner,100,3.0,150,25.0,4.0,0.0,0.9,1,1,"{""kind"":""simulated"",""ref"":""pytest fixture"",""basis"":""hand-calculated test values""}"
+T03,测试牛奶,dairy,breakfast,250,2.0,120,8.0,6.0,10.0,0.7,1,1,"{""kind"":""simulated"",""ref"":""pytest fixture"",""basis"":""hand-calculated test values""}"

@@ -1,0 +1,39 @@
+.........................................                                [100%]
+=============================== warnings summary ===============================
+../../../../opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14
+  /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+tests/test_integration_ab.py: 210 warnings
+tests/test_solvers.py: 108 warnings
+  /home/agent/.local/lib/python3.12/site-packages/pulp/pulp.py:318: DeprecationWarning: Constructing LpVariable(name, ...) directly is deprecated; in PuLP 4.0 use prob.add_variable(name, lowBound, upBound, cat=...). Variables are then attached to the model when created.
+    _v4_deprecation(msg, stacklevel=2)
+
+tests/test_integration_ab.py::test_four_solvers_share_the_same_problem_and_result_contract
+tests/test_integration_ab.py::test_four_solvers_share_the_same_problem_and_result_contract
+tests/test_solvers.py::test_ilp_matches_exhaustive_integer_truth
+tests/test_solvers.py::test_four_ablation_modes[False-False]
+tests/test_solvers.py::test_four_ablation_modes[True-False]
+tests/test_solvers.py::test_four_ablation_modes[False-True]
+tests/test_solvers.py::test_four_ablation_modes[True-True]
+tests/test_solvers.py::test_too_high_diversity_is_infeasible
+  /home/agent/.local/lib/python3.12/site-packages/pulp/pulp.py:1642: DeprecationWarning: Using LpProblem.constraints as a dict mapping is deprecated; in PuLP 4.0 constraints are returned by prob.constraints() as a list. Use get_constraint_by_name(name) or iterate prob.constraints() and compare constraint names.
+    self._warn_mapping()
+
+tests/test_integration_ab.py::test_four_solvers_share_the_same_problem_and_result_contract
+tests/test_integration_ab.py::test_four_solvers_share_the_same_problem_and_result_contract
+tests/test_solvers.py::test_ilp_matches_exhaustive_integer_truth
+tests/test_solvers.py::test_four_ablation_modes[False-False]
+tests/test_solvers.py::test_four_ablation_modes[True-False]
+tests/test_solvers.py::test_four_ablation_modes[False-True]
+tests/test_solvers.py::test_four_ablation_modes[True-True]
+tests/test_solvers.py::test_y_bidirectional_link
+tests/test_solvers.py::test_too_high_diversity_is_infeasible
+  /home/agent/.local/lib/python3.12/site-packages/pulp/apis/coin_api.py:70: DeprecationWarning: PULP_CBC_CMD is deprecated and will be removed in PuLP 4.0. Install CBC with `pip install pulp[cbc]` and use COIN_CMD instead.
+    v4_deprecation(PULP_CBC_CMD_DEPRECATION_MSG, stacklevel=stacklevel)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+41 passed, 336 warnings in 3.22s

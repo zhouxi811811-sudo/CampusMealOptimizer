@@ -1,0 +1,20 @@
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /workspace/scratch/35c5d7b4f05c/env/lib/python3.12/site-packages/pulp/apis/../solverdir/cbc/linux/i64/cbc /tmp/48889be7664d42d08406f2cc9a85ae8a-pulp.mps -sec 5.0 -timeMode elapsed -solve -printingOptions all -solution /tmp/48889be7664d42d08406f2cc9a85ae8a-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 29 COLUMNS
+At line 213 RHS
+At line 238 BOUNDS
+At line 248 ENDATA
+Problem MODEL has 24 rows, 9 columns and 156 elements
+Coin0008I MODEL read with 0 errors
+seconds was changed from 1e+100 to 5
+Option for timeMode changed from cpu to elapsed
+Problem is infeasible - 0.00 seconds
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+

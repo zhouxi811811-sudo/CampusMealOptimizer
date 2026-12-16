@@ -1,0 +1,17 @@
+1 reference base nominal greedy feasible True
+2 reference base nominal lp optimal True
+3 reference base nominal ilp optimal True
+4 reference base nominal improved_ilp optimal True
+5 reference_ablation P0D0 nominal improved_ilp optimal True
+6 reference_ablation P1D0 nominal improved_ilp optimal True
+7 reference_ablation P0D1 nominal improved_ilp optimal True
+8 reference_ablation P1D1 nominal improved_ilp optimal True
+9 failure low_budget low_budget greedy error False
+10 failure low_budget low_budget lp infeasible False
+11 failure low_budget low_budget ilp infeasible False
+12 failure low_budget low_budget improved_ilp infeasible False
+13 failure conflict conflict greedy error False
+14 failure conflict conflict lp error False
+15 failure conflict conflict ilp error False
+16 failure conflict conflict improved_ilp error False
+results/debug

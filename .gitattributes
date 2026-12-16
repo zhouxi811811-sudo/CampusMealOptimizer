@@ -1,0 +1,2 @@
+# Preserve exact file bytes for experiment SHA256 manifests across platforms.
+* -text

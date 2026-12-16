@@ -1,0 +1,55 @@
+{
+  "run_id": "20261216T074403Z-a46a72e3",
+  "split": "debug",
+  "git_commit": "4c4d79ff00ee939eb4b23e172aab6c41aeeedc7c",
+  "python": "3.12.16",
+  "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "affinity": [
+    0
+  ],
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "pulp": "3.3.2",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "suite_sha256": "aba8a7eb98c1a238f8c60073e02c141194db333639a834506da0ab7e6efddac0",
+  "seconds": 0.27732151000009253,
+  "records": 16,
+  "sha256": {
+    "inputs/debug.json": "aba8a7eb98c1a238f8c60073e02c141194db333639a834506da0ab7e6efddac0",
+    "inputs/tiny_foods.csv": "4cf893e3703f135f3e9ed0a52b252b7e8630c6c742ed77eed4d5cf3a34e870bc",
+    "inputs/tiny_limits.json": "089c2218e416ac275582f8ac54676353002cffc7976b60e0c0c2cdcec4eec82a",
+    "inputs/8e6c3a8e06e3169fd1af17642c84aef91f83cf36ac5f86348c0367dc8197ea58.json": "8e6c3a8e06e3169fd1af17642c84aef91f83cf36ac5f86348c0367dc8197ea58",
+    "logs/0009_greedy.txt": "c0730077d70b3bb796d6e5467b748d0b6409234dfa92c2f7f922da21cadd910b",
+    "logs/0016_improved_ilp.txt": "66da44bb1e22b61b143994586476ea66bdb365fe4c9fff23f72c0f67e6549857",
+    "logs/0008_improved_ilp.txt": "704c679e359d6178846fbe5e671f9e44a7666fdb7c062830f646181bbc4091a6",
+    "logs/0004_improved_ilp.txt": "68bb6841dd50a426c82d1d8e42d7ac99a66117f8acd20ca69f5dfde21fffe87d",
+    "logs/0014_lp.txt": "66da44bb1e22b61b143994586476ea66bdb365fe4c9fff23f72c0f67e6549857",
+    "logs/0012_improved_ilp.txt": "43b3d168e0dbbb83ec802f7d45284ce3a2886cb9daef0a76cc2b1efcc224f67a",
+    "logs/0001_greedy.txt": "8421d093baa400d9b946fb407d020899db32f36c5efc40d2d6b5e85ac778e88e",
+    "logs/0003_ilp.txt": "ea880a51306f970bca162a0eac568af7b6d6383194e0c059e16878eb1eb83dda",
+    "logs/0013_greedy.txt": "66da44bb1e22b61b143994586476ea66bdb365fe4c9fff23f72c0f67e6549857",
+    "logs/0005_improved_ilp.txt": "8f72b28d05327a74143387a315f3ff2d34746dc1bea6b8945478957baf8161f3",
+    "logs/0002_lp.txt": "6de432ff268c8afdd9fc92e97c34d56dc8b9248909b6f2f0fb9057c8eb503b9a",
+    "logs/0007_improved_ilp.txt": "d09c39fcba4571beb407df6f6ac0205ea67c1595fc165ffa79c8aa83e2807283",
+    "logs/0006_improved_ilp.txt": "67c203c80c94baa6db7b8eb36ea24f3c453f07909bc3c4a2e82b3ff6023c8691",
+    "logs/0010_lp.txt": "8b4b01226e01573f3b9a58e4d7f848500766bb007a17a1c88a66097a2e25581b",
+    "logs/0015_ilp.txt": "66da44bb1e22b61b143994586476ea66bdb365fe4c9fff23f72c0f67e6549857",
+    "logs/0011_ilp.txt": "9e9feff0382044a980438556c2a1c8aeff344a9c9b2051ae97b053a60f0a1270",
+    "raw/20261216T074403Z-a46a72e3.jsonl": "5c645dc9979a1af972d126999fa48535d8fac8d6f96e1243318369dfca7b1cf0"
+  },
+  "code": {
+    "src/baseline.py": "2968102696dab18b84a8ec22dfa8f89d2af31b3beafa86e5d231d5bbd67021b9",
+    "src/solvers.py": "1846649c174a04f86ae9bbc89751b2576a609d94c4b8ec70b9f52d484623468f",
+    "src/contracts.py": "8266e901ef61d9c33667f0c645f0590516c02ec120bf5522376d5a465857e6ed",
+    "src/data_loader.py": "8b7c3c04813020be6492faf49e6f2c0745be5e3cbf30f66508af7fab27ab70a5",
+    "src/evaluate.py": "e9f1cfd34b4dd4bdc71111a03ef704c9bcdb023dabfe19c69928242c215a00aa",
+    "src/improved_solver.py": "912f8d9f512a01966aa521658901e396113694c030b36ee5c77e21cdaec2d211",
+    "src/__init__.py": "16e499085f57ca3f30190f914ea5d460a419ef1feb993aae52cf1d6015115737",
+    "experiments/run_experiments.py": "69ead4e87c91d222486077c5fc7854729fd201284dbe7b8a36f87c3d0e8a8ea7"
+  }
+}

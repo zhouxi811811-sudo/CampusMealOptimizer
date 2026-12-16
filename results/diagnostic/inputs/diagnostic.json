@@ -1,0 +1,6 @@
+{
+  "split":"diagnostic","data":"data/food_data.csv",
+  "limits":"data/nutrition_limits.json","seeds":[],
+  "sweep_instances":0,"failures":[], "budget":[13,14,15,16,17,18,19],
+  "base_commit":"4c4d79ff00ee939eb4b23e172aab6c41aeeedc7c"
+}

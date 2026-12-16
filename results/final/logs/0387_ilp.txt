@@ -1,0 +1,12 @@
+["exception", {}]
+Traceback (most recent call last):
+  File "/workspace/scratch/35c5d7b4f05c/CampusMealOptimizer-feature-b-solvers/experiments/run_experiments.py", line 167, in run_case
+    validate_data(problem.foods, problem.config)
+  File "/workspace/scratch/35c5d7b4f05c/CampusMealOptimizer-feature-b-solvers/src/data_loader.py", line 461, in validate_data
+    normalize_config(config, source="config")
+  File "/workspace/scratch/35c5d7b4f05c/CampusMealOptimizer-feature-b-solvers/src/data_loader.py", line 338, in normalize_config
+    lower, upper = _as_pair(normalized["daily"][nutrient], f"daily.{nutrient}")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/35c5d7b4f05c/CampusMealOptimizer-feature-b-solvers/src/data_loader.py", line 297, in _as_pair
+    raise ValueError(f"config: {name} lower must be <= upper, got {value!r}")
+ValueError: config: daily.protein_g lower must be <= upper, got [121.0, 120.0]
