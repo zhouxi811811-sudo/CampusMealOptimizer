@@ -37,3 +37,22 @@ python -m pytest -q
 ```
 
 当前执行环境 Python 3.13.5、NumPy 2.3.5、pandas 2.2.3、SciPy 1.17.0、pytest 9.0.2。PuLP 未安装且环境无法联网安装，当前测试实际结果为 `3 passed, 10 skipped`；LP 已运行，PuLP/CBC 相关测试跳过，不能宣称 ILP/CBC 已实测。安装 PuLP/CBC 后必须重跑全套测试并记录版本。
+
+## 2026-12-16：A+B 联调与独立复测
+
+采用 A 交付包中的正式数据合同、加载器、Greedy 和测试；交付包原 B 分支的全部文件 blob 与 GitHub 原 B 分支一致。确认两项兼容性修正：PuLP 固定在 3.x，CBC 不显式传入 `threads=1`（A 在 Windows 上报告该参数导致死锁）。模型公式、约束及求解状态映射未变。
+
+本次独立复测（Linux，Python 3.12.16、NumPy 2.3.5、pandas 2.2.3、SciPy 1.17.0、PuLP 3.3.2、pytest 9.2.0）：
+
+- `python -m compileall -q src tests`：通过。
+- `python -m pytest -q`：41 passed，0 skipped，3.07 s。存在 PuLP 4.0 API 迁移与 pytest 插件弃用警告，当前锁定的版本可运行。
+- 使用 A 的 30 条**模拟**菜品数据及冻结配置，四种算法均返回正式 `src.contracts.SolveResult`。
+
+| 算法 | 状态 | 目标值 | 模型成本（元） | 菜品数 |
+| --- | --- | ---: | ---: | ---: |
+| Greedy | feasible | 23 | 23 | 8 |
+| LP | optimal | 11.996219 | 11.996219 | 5 |
+| ILP | optimal | 12.5 | 12.5 | 4 |
+| Improved ILP | optimal | 0.393571 | 13 | 6 |
+
+LP 为连续松弛；改进 ILP 的无量纲目标 J 不应直接与成本目标比较。四种消融模式也在该数据上实测为 optimal（成本分别为 12.5、12.5、13、13 元，对应关闭/开启偏好及多样性）。以上不是实测食堂价格或个人膳食建议。C 的独立 evaluate 和实验报告尚未接入。

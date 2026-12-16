@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "daily": {
+    "energy_kcal": [
+      400,
+      600
+    ],
+    "protein_g": [
+      30,
+      70
+    ],
+    "fat_g": [
+      8,
+      25
+    ],
+    "carb_g": [
+      40,
+      100
+    ]
+  },
+  "meal_energy_share": {
+    "breakfast": [
+      0.15,
+      0.3
+    ],
+    "lunch": [
+      0.35,
+      0.55
+    ],
+    "dinner": [
+      0.3,
+      0.5
+    ]
+  },
+  "meal_portions": {
+    "breakfast": [
+      1,
+      1
+    ],
+    "lunch": [
+      1,
+      1
+    ],
+    "dinner": [
+      1,
+      1
+    ]
+  },
+  "budget_yuan": 6,
+  "diversity_min": 2,
+  "weights": {
+    "preference": 0.2
+  },
+  "cost_scale": 6,
+  "time_limit_s": 5,
+  "tolerance": 1e-06
+}

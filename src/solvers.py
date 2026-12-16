@@ -480,7 +480,10 @@ def _solve_pulp_model(problem: Any, model: Any, x: dict[tuple[int, str], Any], *
     try:
         with tempfile.TemporaryDirectory(prefix="mealopt_cbc_") as temp_dir:
             log_path = os.path.join(temp_dir, "cbc.log")
-            solver = pulp.PULP_CBC_CMD(msg=False, timeLimit=data["time_limit_s"], threads=1, logPath=log_path)
+            # Do not pass ``threads``: the CBC 2.10.3 binary bundled with PuLP
+            # deadlocks on Windows when launched with ``-threads 1``.  Without
+            # the flag CBC stays single-threaded, which is what we want anyway.
+            solver = pulp.PULP_CBC_CMD(msg=False, timeLimit=data["time_limit_s"], logPath=log_path)
             raw_status = model.solve(solver)
             if os.path.exists(log_path):
                 with open(log_path, "r", encoding="utf-8", errors="replace") as handle:

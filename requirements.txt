@@ -1,6 +1,7 @@
 numpy
 pandas
 scipy
-pulp
+# PuLP 4.x rewrote the API; the solvers use the 3.x `lowBound`/`PULP_CBC_CMD` API.
+pulp>=3.0,<4
 matplotlib
 pytest
